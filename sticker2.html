@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sticker It</title>
+
+<style>
+:root {
+    --primary: rgb(28, 162, 167);
+    --text-dark: #333;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(
+        180deg,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0)
+    );
+    z-index: 1000;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo {
+    color: #08c7d1;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.nav-right svg {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+
+/* Body spacing for fixed navbar */
+body {
+    padding-top: 90px;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 60px;
+}
+
+/* Header Section */
+.header {
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #555;
+}
+
+/* Button */
+.start {
+    display: flex;
+    justify-content: center;
+}
+
+.button {
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: var(--primary);
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #149fa4;
+}
+
+/* Video */
+.video {
+    display: flex;
+    justify-content: center;
+}
+
+/* Cards Section */
+.container-image {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+}
+
+.card {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.image {
+    width: 250px;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.label {
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--text-dark);
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 30px;
+    }
+
+    .container-image {
+        justify-content: center;
+    }
+
+    .nav-links {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="nav-left">
+        <div class="logo">STICKER IT</div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Predesigned</a></li>
+            <li><a href="#">Stickers</a></li>
+            <li><a href="#">Shaped Sticker</a></li>
+            <li><a href="#">My List</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-right">
+        <!-- Search Icon -->
+        <svg viewBox="0 0 24 24" fill="white">
+            <path d="M15.5 14h-.79l-.28-.27A6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 5L20.5 19l-5-5z"/>
+        </svg>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<div class="container">
+
+    <div class="header">
+        <h1>Free Online Designer</h1>
+        <p>
+            Graphic is a free-to-use online sticker maker.
+            No design experience needed. Start with pre-made designs,
+            upload your artwork or a blank canvas.
+        </p>
+    </div>
+
+    <div class="start">
+        <button class="button">Start Designing</button>
+    </div>
+
+    <div class="video">
+        <video width="320" height="240" controls>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <h2>Start with pre-made designs</h2>
+<div class="container-image">
+    <div class="card">
+<div class ="image">
+    <img src="1.avif"alt="img1">
+</div>
+    <p class="label">simple creative modern vertical logo</p>
+</div>
+<div class="card">
+<div class ="image">
+    <img src="2.avif"alt="img2">
+</div>
+    <p class="label">simple creative modern vertical logo</p>
+</div>
+<div class="card">
+<div class ="image">
+    <img src="3.avif"alt="img3"></div>
+    <p class="label">simple creative modern vertical logo</p>
+   </div> <div class="card">
+   <div class ="image">
+    <img src="5.avif"alt="img4"></div>
+    <p class="label">simple creative modern vertical logo</p>
+    </div>
+    </div>
+
+    <h2>Design in a shape</h2>
+
+   <div class="container-image">
+    <div class="card">
+     <div class ="image">
+    <img src="circle.png"alt="img1"></div>
+    <p class="label">Circle</p>
+    </div><div class="card">
+     <div class ="image">
+    <img src="rectangle.png"alt="img2"></div>
+    <p lass="label">Rectangle</p>
+    </div><div class="card">
+     <div class ="image">
+    <img src="square.png"alt="img3"></div>
+    <p class="label">Square</p>
+    </div><div class="card">
+     <div class ="image">
+    <img src="heart.png"alt="img4"></div>
+    <p class="label">Heart</p>
+    </div><div class="card">
+     <div class ="image">
+    <img src="triangle.png"alt="img5"></div>
+    <p class="label">Traingle</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
